@@ -1,15 +1,7 @@
 ---
 name: ai-customer-support-bot
-description: Design omnichannel AI support flows, intent trees, escalation rules, and empathetic macros. / Thiết kế kịch bản chatbot chăm sóc khách hàng đa kênh, phân loại ý định và quy tắc chuyển nhân viên.
-metadata:
-  title: AI Customer Support Bot
-  group: Global Bilingual
-  target_users: CX Teams, E-commerce Shops / Đội CSKH, Chủ shop
-  menu_categories:
-    - Automation
-    - Business
-    - E-commerce
-  version: "1.0.0"
+description: >-
+  Use when applying AI Customer Support Bot: Design omnichannel AI support flows, intent trees, escalation rules, and empathetic macros. / Thiết kế kịch bản chatbot chăm sóc khách hàng đa kênh, phân loại ý định và quy tắc chuyển nhân viên.
 ---
 
 # AI Customer Support Bot
