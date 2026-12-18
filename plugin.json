@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-customer-support-bot",
   "homepage": "https://github.com/vbc-official",
-  "description": "Design omnichannel AI support flows, intent trees, escalation rules, and empathetic macros. Thiết kế kịch bản chatbot chăm sóc khách hàng đa kênh, phân loại ý định và quy tắc chuyển nhân viên. Target: CX Teams, E-commerce Shops / Đội CSKH, Chủ shop.",
+  "description": "Design omnichannel AI support flows, intent trees, escalation rules, and empathetic | Thiết kế kịch bản chatbot chăm sóc khách hàng đa kênh, phân loại ý định và quy tắc chuyển nhân viên",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Build a new AI support bot or rule+LLM hybrid flow for Website, Facebook Messenger, Zalo OA, Instagram, or WhatsApp",
